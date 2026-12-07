@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DocumentRules documentId="NAV_F08" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="1.11.0">
+<DocumentRules documentId="NAV_F08" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="1.13.0">
     <Form formId="NAV_F08">
         <Elem name="Field_0A0001F010A" type="FIELD">
             <Rules>
@@ -554,7 +554,7 @@
         <Elem name="Field_0A0001G005A" type="FIELD">
             <Rules>
                 <Rule ruleId="161">
-                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( ((if(empty(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )) else 0))) then 0 else number(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )) else 0))) &lt; (if(empty(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))) then 0 else number(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]')))))))) then () else map{ 'path':concat(fn:path(//Form_NAV_F08), '/Block_120001/FieldGroup_120002/Field_0A0001G005A')} else  for $i in (1 to count($nodes))  return if (not( ( ((if(empty(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )) else 0))) then 0 else number(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '01' )) else 0))) &lt; (if(empty(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))) then 0 else number(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001G005A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001G005A) else concat(fn:path(//Form_NAV_F08), '/Block_120001/FieldGroup_120002/Field_0A0001G005A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'161', 'errorCode':'M025', 'fieldId':'Field_0A0001G005A', 'message':' Az Időszak mezőben megadott időszak későbbi, mint a kitöltés aktuális dátuma!  (Hibakód=M025)' }  )</Xpath>
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( ((if(empty(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )) else 0))) then 0 else number(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )) else 0))) &lt; (if(empty(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))) then 0 else number(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]')))))))) then () else map{ 'path':concat(fn:path(//Form_NAV_F08), '/Block_120001/FieldGroup_120002/Field_0A0001G005A')} else  for $i in (1 to count($nodes))  return if (not( ( ((if(empty(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )) else 0))) then 0 else number(( if(number((concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )))) then (concat((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001G005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001G005A/text()), '31' )) else 0))) &lt; (if(empty(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))) then 0 else number(( xs:decimal(format-date(current-date(), '[Y0000][M00][D00]'))))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001G005A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001G005A) else concat(fn:path(//Form_NAV_F08), '/Block_120001/FieldGroup_120002/Field_0A0001G005A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'161', 'errorCode':'M025', 'fieldId':'Field_0A0001G005A', 'message':' Az Időszak mezőben megadott időszak csak korábbi lehet, mint a kitöltés aktuális dátuma.    (Hibakód=M025)' }  )</Xpath>
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
@@ -606,11 +606,6 @@
                     <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', ''))))))) or ( (number(( string-length(string((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', ''))))))) = number(8))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'157','severity':'CRITICAL','errorCode':'M042','fieldId':'Field_form','message':'A Dátum mező   kitöltése  teljes hosszon kötelező!  (Hibakód=M042)'}))</Xpath>
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
-                </Rule>
-                <Rule ruleId="155">
-                    <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', ''))))))) or ( (replace(concat(if((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', ''))) castable as xs:decimal) then (format-number(xs:decimal((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', '')))), '00000000')) else (if(empty(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120002/Field_0A0001I002A/text(), '-', ''))), ''), '(\d{4})(\d{2})(\d{2})', '$1-$2-$3') castable as xs:date)))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'155','severity':'ERROR','errorCode':'155','fieldId':'Field_form','message':'[Nyomtatvány] kitöltött ( keltdat ) = jódátum ( keltdat ) (Hibakód=155)'}))</Xpath>
-                    <RuleType>VALIDITY_RULE</RuleType>
-                    <Severity>ERROR</Severity>
                 </Rule>
             </Rules>
         </Elem>
@@ -1292,52 +1287,52 @@
             <Matrix matrixId="nav_f06_címzett_szerv">
                 <Row>
                     <Col>HU311500</Col>
-                    <Col>NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Bács-Kiskun Megyei Adó- és Vámigazgatósága</Col>
                     <Col>03</Col>
                 </Row>
                 <Row>
                     <Col>HU211000</Col>
-                    <Col>NAV Baranya Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Baranya Megyei Adó- és Vámigazgatósága</Col>
                     <Col>02</Col>
                 </Row>
                 <Row>
                     <Col>HU521000</Col>
-                    <Col>NAV Békés Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Békés Megyei Adó- és Vámigazgatósága</Col>
                     <Col>04</Col>
                 </Row>
                 <Row>
                     <Col>HU411000</Col>
-                    <Col>NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Borsod-Abaúj-Zemplén Megyei Adó- és Vámigazgatósága</Col>
                     <Col>05</Col>
                 </Row>
                 <Row>
                     <Col>HU511000</Col>
-                    <Col>NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Csongrád-Csanád Megyei Adó- és Vámigazgatósága</Col>
                     <Col>06</Col>
                 </Row>
                 <Row>
                     <Col>HU821000</Col>
-                    <Col>NAV Fejér Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Fejér Megyei Adó- és Vámigazgatósága</Col>
                     <Col>07</Col>
                 </Row>
                 <Row>
                     <Col>HU611000</Col>
-                    <Col>NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</Col>
+                    <Col>NAV Győr-Moson-Sopron Megyei Adó-és Vámigazgatósága</Col>
                     <Col>08</Col>
                 </Row>
                 <Row>
                     <Col>HU711000</Col>
-                    <Col>NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Hajdú-Bihar Megyei Adó- és Vámigazgatósága</Col>
                     <Col>09</Col>
                 </Row>
                 <Row>
                     <Col>HU421000</Col>
-                    <Col>NAV Heves Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Heves Megyei Adó- és Vámigazgatósága</Col>
                     <Col>10</Col>
                 </Row>
                 <Row>
                     <Col>HU321000</Col>
-                    <Col>NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Jász-Nagykun-Szolnok Megyei Adó- és Vámigazgatósága</Col>
                     <Col>16</Col>
                 </Row>
                 <Row>
@@ -1352,7 +1347,7 @@
                 </Row>
                 <Row>
                     <Col>HU621000</Col>
-                    <Col>NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Komárom-Esztergom Megyei Adó- és Vámigazgatósága</Col>
                     <Col>11</Col>
                 </Row>
                 <Row>
@@ -1362,12 +1357,12 @@
                 </Row>
                 <Row>
                     <Col>HU831000</Col>
-                    <Col>NAV Nógrád Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Nógrád Megyei Adó- és Vámigazgatósága</Col>
                     <Col>12</Col>
                 </Row>
                 <Row>
                     <Col>HU811000</Col>
-                    <Col>NAV Pest Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Pest Megyei Adó- és Vámigazgatósága</Col>
                     <Col>13</Col>
                 </Row>
                 <Row>
@@ -1377,12 +1372,12 @@
                 </Row>
                 <Row>
                     <Col>HU221000</Col>
-                    <Col>NAV Somogy Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Somogy Megyei Adó- és Vámigazgatósága</Col>
                     <Col>14</Col>
                 </Row>
                 <Row>
                     <Col>HU721000</Col>
-                    <Col>NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Szabolcs-Szatmár-Bereg Megyei Adó- és Vámigazgatósága</Col>
                     <Col>15</Col>
                 </Row>
                 <Row>
@@ -1392,22 +1387,22 @@
                 </Row>
                 <Row>
                     <Col>HU231000</Col>
-                    <Col>NAV Tolna Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Tolna Megyei Adó- és Vámigazgatósága</Col>
                     <Col>17</Col>
                 </Row>
                 <Row>
                     <Col>HU911000</Col>
-                    <Col>NAV Vas Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Vas Megyei Adó- és Vámigazgatósága</Col>
                     <Col>18</Col>
                 </Row>
                 <Row>
                     <Col>HU631000</Col>
-                    <Col>NAV Veszprém Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Veszprém Megyei Adó- és Vámigazgatósága</Col>
                     <Col>19</Col>
                 </Row>
                 <Row>
                     <Col>HU921000</Col>
-                    <Col>NAV Zala Vármegyei Adó- és Vámigazgatósága</Col>
+                    <Col>NAV Zala Megyei Adó- és Vámigazgatósága</Col>
                     <Col>20</Col>
                 </Row>
                 <Row>

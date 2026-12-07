@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F08" info="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" mainDocumentId="NAV_F08" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_F08" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" webName="NAV_F08" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F08" info="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" mainDocumentId="NAV_F08" major="1" minor="13" mukodesiMod="NORMAL" name="NAV_F08" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" webName="NAV_F08" webOnell="false">
     <Form id="NAV_F08" name="NAV_F08" webDefaultLength="4" webInfo="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" webName="NAV_F08">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -453,128 +453,124 @@
             <Msg>A Dátum mező   kitöltése  teljes hosszon kötelező!  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="error">
-            <CalcId>155</CalcId>
-            <Msg>[Nyomtatvány] kitöltött ( keltdat ) =&gt; jódátum ( keltdat ) (Hibakód=&lt;155/&gt;)</Msg>
-        </Message>
-        <Message id="7" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="8" msgLevel="fatalerror">
+        <Message id="7" msgLevel="fatalerror">
             <CalcId>35</CalcId>
             <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="fatalerror">
+        <Message id="8" msgLevel="fatalerror">
             <CalcId>125</CalcId>
             <Msg>Az adószám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="fatalerror">
+        <Message id="9" msgLevel="fatalerror">
             <CalcId>154</CalcId>
             <Msg>Az adószám mező kitöltése kötelező!  (Hibakód=&lt;M051&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="fatalerror">
+        <Message id="10" msgLevel="fatalerror">
             <CalcId>53</CalcId>
             <Msg>Az engedélyszám hibás!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="fatalerror">
+        <Message id="11" msgLevel="fatalerror">
             <CalcId>126</CalcId>
             <Msg>Az engedélyszám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="fatalerror">
+        <Message id="12" msgLevel="fatalerror">
             <CalcId>106</CalcId>
             <Msg>A Neve mező kitöltése kötelező!   (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="fatalerror">
+        <Message id="13" msgLevel="fatalerror">
             <CalcId>107</CalcId>
             <Msg>A székhelye/telephelye címénél az Irányítószám mezőt kötelező kitölteni!    (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="error">
+        <Message id="14" msgLevel="error">
             <CalcId>118</CalcId>
             <Msg>A székhelye/telephelye címénél az Irányítószám mező minden karakterét kötelező kitölteni!   (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>108</CalcId>
             <Msg>A székhelye/telephelye címénél a Város/község mezőt kötelező kitölteni!    (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>114</CalcId>
             <Msg>A székhelye/telephelye címénél a közterület neve mezőt kötelező kitölteni!    (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>115</CalcId>
             <Msg>A székhelye/telephelye címénél a Közterület jellege mezőt kötelező kitölteni!     (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>109</CalcId>
             <Msg>A székhelye/telephelye címénél a Házszám mezőt kötelező kitölteni!   (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="warning">
+        <Message id="19" msgLevel="warning">
             <CalcId>110</CalcId>
             <Msg>A székhelye/telephelye címénél az Épület mező nincs  kitöltve.  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="warning">
+        <Message id="20" msgLevel="warning">
             <CalcId>111</CalcId>
             <Msg>A székhelye/telephelye címénél a Lépcsőház mező nincs  kitöltve.  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="warning">
+        <Message id="21" msgLevel="warning">
             <CalcId>112</CalcId>
             <Msg>A székhelye/telephelye címénél az Emelet mező nincs  kitöltve.   (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="warning">
+        <Message id="22" msgLevel="warning">
             <CalcId>113</CalcId>
             <Msg>A székhelye/telephelye címénél az Ajtó mező nincs kitöltve. (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>105</CalcId>
             <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma  és a kiválasztott Címzett szerv nincs összhangban egymással.   (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>119</CalcId>
             <Msg>A székhelye/telephelye címnél a Címzett szerv mezőt kötelező kitölteni!   (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>116</CalcId>
             <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma hibás.  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>117</CalcId>
             <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma mező fémkereskedő esetében kitöltendő!   (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>161</CalcId>
-            <Msg>Az Időszak mezőben megadott időszak későbbi, mint a kitöltés aktuális dátuma!  (Hibakód=&lt;M025&gt;)</Msg>
+            <Msg>Az Időszak mezőben megadott időszak csak korábbi lehet, mint a kitöltés aktuális dátuma.    (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="fatalerror">
+        <Message id="28" msgLevel="fatalerror">
             <CalcId>162</CalcId>
             <Msg>Érvénytele dátum!  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="fatalerror">
+        <Message id="29" msgLevel="fatalerror">
             <CalcId>120</CalcId>
             <Msg>Az Időszak mező nem került kitöltésre.  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="30" msgLevel="fatalerror">
             <CalcId>121</CalcId>
             <Msg>Az Időszak mező nem teljes hosszban került kitöltésre!  (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="fatalerror">
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>32</CalcId>
             <Msg>A Hivatkozott ügyszám mezőben feltüntett ügyszám hibás!   (Hibakód=&lt;M033&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>129</CalcId>
             <Msg>A Helység mező kitöltése kötelező!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>31</CalcId>
             <Msg>A Bejelentő azonosító mező mezőben feltüntett azonosító hibás. (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="fatalerror">
+        <Message id="34" msgLevel="fatalerror">
             <CalcId>132</CalcId>
             <Msg>A bejelentő azonosító mezőt kötelező kitölteni.  (Hibakód=&lt;M044&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="fatalerror">
+        <Message id="35" msgLevel="fatalerror">
             <CalcId>133</CalcId>
             <CalcId>134</CalcId>
             <CalcId>135</CalcId>
@@ -597,11 +593,11 @@
             <CalcId>152</CalcId>
             <Msg>A Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték nem mindegyik fémkereskedelmi engedélyköteles anyag vonatkozásában került kitöltésre! (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="fatalerror">
+        <Message id="36" msgLevel="fatalerror">
             <CalcId>158</CalcId>
             <Msg>A  Dátum mezőben megadott dátum nem lehet korábbi, mint a kitöltés aktuális dátuma!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="error">
+        <Message id="37" msgLevel="error">
             <CalcId>100015</CalcId>
             <CalcId>100021</CalcId>
             <CalcId>100022</CalcId>
@@ -995,28 +991,28 @@
             <Value>u.</Value>
             <Value>u</Value>
         </ValuesList>
-        <ValuesList id="-1220205409" index="2">
-            <List>HU311500=NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU211000=NAV Baranya Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU521000=NAV Békés Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU411000=NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU511000=NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU821000=NAV Fejér Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU611000=NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</List>
-            <List>HU711000=NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU421000=NAV Heves Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU321000=NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</List>
+        <ValuesList id="-1683475486" index="2">
+            <List>HU311500=NAV Bács-Kiskun Megyei Adó- és Vámigazgatósága</List>
+            <List>HU211000=NAV Baranya Megyei Adó- és Vámigazgatósága</List>
+            <List>HU521000=NAV Békés Megyei Adó- és Vámigazgatósága</List>
+            <List>HU411000=NAV Borsod-Abaúj-Zemplén Megyei Adó- és Vámigazgatósága</List>
+            <List>HU511000=NAV Csongrád-Csanád Megyei Adó- és Vámigazgatósága</List>
+            <List>HU821000=NAV Fejér Megyei Adó- és Vámigazgatósága</List>
+            <List>HU611000=NAV Győr-Moson-Sopron Megyei Adó-és Vámigazgatósága</List>
+            <List>HU711000=NAV Hajdú-Bihar Megyei Adó- és Vámigazgatósága</List>
+            <List>HU421000=NAV Heves Megyei Adó- és Vámigazgatósága</List>
+            <List>HU321000=NAV Jász-Nagykun-Szolnok Megyei Adó- és Vámigazgatósága</List>
             <List>HU160000=NAV Kelet-budapesti Adó- és Vámigazgatósága</List>
             <List>HU102000=NAV Kiemelt Adó- és Vámigazgatósága</List>
-            <List>HU621000=NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU831000=NAV Nógrád Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU811000=NAV Pest Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU221000=NAV Somogy Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU721000=NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU231000=NAV Tolna Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU911000=NAV Vas Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU631000=NAV Veszprém Vármegyei Adó- és Vámigazgatósága</List>
-            <List>HU921000=NAV Zala Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU621000=NAV Komárom-Esztergom Megyei Adó- és Vámigazgatósága</List>
+            <List>HU831000=NAV Nógrád Megyei Adó- és Vámigazgatósága</List>
+            <List>HU811000=NAV Pest Megyei Adó- és Vámigazgatósága</List>
+            <List>HU221000=NAV Somogy Megyei Adó- és Vámigazgatósága</List>
+            <List>HU721000=NAV Szabolcs-Szatmár-Bereg Megyei Adó- és Vámigazgatósága</List>
+            <List>HU231000=NAV Tolna Megyei Adó- és Vámigazgatósága</List>
+            <List>HU911000=NAV Vas Megyei Adó- és Vámigazgatósága</List>
+            <List>HU631000=NAV Veszprém Megyei Adó- és Vámigazgatósága</List>
+            <List>HU921000=NAV Zala Megyei Adó- és Vámigazgatósága</List>
             <Value>HU311500</Value>
             <Value>HU211000</Value>
             <Value>HU521000</Value>

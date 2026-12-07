@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.11.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.13.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.11.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.13.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -945,52 +945,52 @@
       <restriction base="xs:string">
          <enumeration value="HU311500">
             <annotation>
-               <documentation>HU311500=NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU311500=NAV Bács-Kiskun Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU211000">
             <annotation>
-               <documentation>HU211000=NAV Baranya Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU211000=NAV Baranya Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU521000">
             <annotation>
-               <documentation>HU521000=NAV Békés Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU521000=NAV Békés Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU411000">
             <annotation>
-               <documentation>HU411000=NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU411000=NAV Borsod-Abaúj-Zemplén Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU511000">
             <annotation>
-               <documentation>HU511000=NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU511000=NAV Csongrád-Csanád Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU821000">
             <annotation>
-               <documentation>HU821000=NAV Fejér Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU821000=NAV Fejér Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU611000">
             <annotation>
-               <documentation>HU611000=NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</documentation>
+               <documentation>HU611000=NAV Győr-Moson-Sopron Megyei Adó-és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU711000">
             <annotation>
-               <documentation>HU711000=NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU711000=NAV Hajdú-Bihar Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU421000">
             <annotation>
-               <documentation>HU421000=NAV Heves Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU421000=NAV Heves Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU321000">
             <annotation>
-               <documentation>HU321000=NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU321000=NAV Jász-Nagykun-Szolnok Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU160000">
@@ -1005,47 +1005,47 @@
          </enumeration>
          <enumeration value="HU621000">
             <annotation>
-               <documentation>HU621000=NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU621000=NAV Komárom-Esztergom Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU831000">
             <annotation>
-               <documentation>HU831000=NAV Nógrád Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU831000=NAV Nógrád Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU811000">
             <annotation>
-               <documentation>HU811000=NAV Pest Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU811000=NAV Pest Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU221000">
             <annotation>
-               <documentation>HU221000=NAV Somogy Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU221000=NAV Somogy Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU721000">
             <annotation>
-               <documentation>HU721000=NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU721000=NAV Szabolcs-Szatmár-Bereg Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU231000">
             <annotation>
-               <documentation>HU231000=NAV Tolna Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU231000=NAV Tolna Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU911000">
             <annotation>
-               <documentation>HU911000=NAV Vas Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU911000=NAV Vas Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU631000">
             <annotation>
-               <documentation>HU631000=NAV Veszprém Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU631000=NAV Veszprém Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
          <enumeration value="HU921000">
             <annotation>
-               <documentation>HU921000=NAV Zala Vármegyei Adó- és Vámigazgatósága</documentation>
+               <documentation>HU921000=NAV Zala Megyei Adó- és Vámigazgatósága</documentation>
             </annotation>
          </enumeration>
       </restriction>
