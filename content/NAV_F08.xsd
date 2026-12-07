@@ -1,0 +1,2218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+        xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
+        xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.11.0"
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F08/1.11.0">
+   <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
+           schemaLocation="form_xsd_metaschema.xsd"/>
+   <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
+           schemaLocation="baseForm.xsd"/>
+   <element name="Doc_NAV_F08"
+            type="tns:Doc_NAV_F08_Type"
+            meta:metaType="DocMetaType">
+      <annotation>
+         <documentation>Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel</documentation>
+      </annotation>
+      <xs:unique name="uniqueFileId_Attachment_1">
+         <xs:selector xpath="Form_NAV_F08/Attachment_1"/>
+         <xs:field xpath="fileId"/>
+      </xs:unique>
+      <xs:unique name="uniqueFileId_Attachment_2">
+         <xs:selector xpath="Form_NAV_F08/Attachment_2"/>
+         <xs:field xpath="fileId"/>
+      </xs:unique>
+   </element>
+   <complexType name="Doc_NAV_F08_Type">
+      <annotation>
+         <documentation>A teljes bizonylat szerkezetet leíró típus</documentation>
+      </annotation>
+      <sequence>
+         <element name="Form_NAV_F08"
+                  type="tns:Form_NAV_F08_Type"
+                  minOccurs="1"
+                  maxOccurs="1"
+                  meta:metaType="FormMetaType">
+            <annotation>
+               <documentation>NAV_F08 részbizonylat</documentation>
+            </annotation>
+         </element>
+      </sequence>
+   </complexType>
+   <simpleType name="Enum_NAV_F08_0A0001F007A">
+      <annotation>
+         <documentation>Enum értékek </documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="utca">
+            <annotation>
+               <documentation>utca=148</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="út">
+            <annotation>
+               <documentation>út=150</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tér">
+            <annotation>
+               <documentation>tér=143</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="köz">
+            <annotation>
+               <documentation>köz=78</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="akna">
+            <annotation>
+               <documentation>akna=2</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="akna-alsó">
+            <annotation>
+               <documentation>akna-alsó=3</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="akna-felső">
+            <annotation>
+               <documentation>akna-felső=4</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="alagút">
+            <annotation>
+               <documentation>alagút=5</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="alsórakpart">
+            <annotation>
+               <documentation>alsórakpart=6</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="arborétum">
+            <annotation>
+               <documentation>arborétum=7</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="autópálya">
+            <annotation>
+               <documentation>autópálya=175</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="autóút">
+            <annotation>
+               <documentation>autóút=8</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="állat- és növ.kert">
+            <annotation>
+               <documentation>állat- és növ.kert=9</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="állomás">
+            <annotation>
+               <documentation>állomás=10</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="árnyék">
+            <annotation>
+               <documentation>árnyék=11</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="árok">
+            <annotation>
+               <documentation>árok=12</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="átjáró">
+            <annotation>
+               <documentation>átjáró=13</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="barakképület">
+            <annotation>
+               <documentation>barakképület=14</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="barlang">
+            <annotation>
+               <documentation>barlang=15</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bánya">
+            <annotation>
+               <documentation>bánya=16</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bányatelep">
+            <annotation>
+               <documentation>bányatelep=17</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bástya">
+            <annotation>
+               <documentation>bástya=18</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bástyája">
+            <annotation>
+               <documentation>bástyája=19</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bejáró">
+            <annotation>
+               <documentation>bejáró=20</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="bekötőút">
+            <annotation>
+               <documentation>bekötőút=21</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="csárda">
+            <annotation>
+               <documentation>csárda=22</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="csónakházak">
+            <annotation>
+               <documentation>csónakházak=23</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="domb">
+            <annotation>
+               <documentation>domb=24</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="dűlő">
+            <annotation>
+               <documentation>dűlő=25</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="dűlősor">
+            <annotation>
+               <documentation>dűlősor=26</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="dűlőterület">
+            <annotation>
+               <documentation>dűlőterület=27</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="dűlőút">
+            <annotation>
+               <documentation>dűlőút=28</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="egyetemváros">
+            <annotation>
+               <documentation>egyetemváros=29</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="egyéb">
+            <annotation>
+               <documentation>egyéb=30</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="elágazás">
+            <annotation>
+               <documentation>elágazás=31</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="emlékút">
+            <annotation>
+               <documentation>emlékút=32</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="erdészház">
+            <annotation>
+               <documentation>erdészház=33</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="erdészlak">
+            <annotation>
+               <documentation>erdészlak=34</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="erdő">
+            <annotation>
+               <documentation>erdő=35</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="erdősor">
+            <annotation>
+               <documentation>erdősor=36</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="fasor">
+            <annotation>
+               <documentation>fasor=37</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="fasora">
+            <annotation>
+               <documentation>fasora=38</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="felső">
+            <annotation>
+               <documentation>felső=39</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="forduló">
+            <annotation>
+               <documentation>forduló=40</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="föld">
+            <annotation>
+               <documentation>föld=41</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="főmérnökség">
+            <annotation>
+               <documentation>főmérnökség=42</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="főtér">
+            <annotation>
+               <documentation>főtér=43</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="főút">
+            <annotation>
+               <documentation>főút=44</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gát">
+            <annotation>
+               <documentation>gát=45</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gátőrház">
+            <annotation>
+               <documentation>gátőrház=46</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gátsor">
+            <annotation>
+               <documentation>gátsor=47</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gyár">
+            <annotation>
+               <documentation>gyár=48</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gyártelep">
+            <annotation>
+               <documentation>gyártelep=49</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gyárváros">
+            <annotation>
+               <documentation>gyárváros=50</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="gyümölcsös">
+            <annotation>
+               <documentation>gyümölcsös=51</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hajóállomás">
+            <annotation>
+               <documentation>hajóállomás=176</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="határsor">
+            <annotation>
+               <documentation>határsor=52</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="határút">
+            <annotation>
+               <documentation>határút=53</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="ház">
+            <annotation>
+               <documentation>ház=54</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hegy">
+            <annotation>
+               <documentation>hegy=55</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hegyhát">
+            <annotation>
+               <documentation>hegyhát=56</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hegyhátdűlő">
+            <annotation>
+               <documentation>hegyhátdűlő=57</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hegyhátköz">
+            <annotation>
+               <documentation>hegyhátköz=58</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hídfő">
+            <annotation>
+               <documentation>hídfő=59</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="hrsz.">
+            <annotation>
+               <documentation>hrsz.=61</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="iskola">
+            <annotation>
+               <documentation>iskola=60</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="játszótér">
+            <annotation>
+               <documentation>játszótér=62</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kapu">
+            <annotation>
+               <documentation>kapu=63</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kastély">
+            <annotation>
+               <documentation>kastély=64</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kert">
+            <annotation>
+               <documentation>kert=65</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kertsor">
+            <annotation>
+               <documentation>kertsor=66</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kilátó">
+            <annotation>
+               <documentation>kilátó=67</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kioszk">
+            <annotation>
+               <documentation>kioszk=68</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kocsiszín">
+            <annotation>
+               <documentation>kocsiszín=69</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kolónia">
+            <annotation>
+               <documentation>kolónia=70</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="korzó">
+            <annotation>
+               <documentation>korzó=71</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kör">
+            <annotation>
+               <documentation>kör=72</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="körönd">
+            <annotation>
+               <documentation>körönd=73</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="körtér">
+            <annotation>
+               <documentation>körtér=74</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="körút">
+            <annotation>
+               <documentation>körút=75</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="körvasútsor">
+            <annotation>
+               <documentation>körvasútsor=76</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="körzet">
+            <annotation>
+               <documentation>körzet=77</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kultúrpark">
+            <annotation>
+               <documentation>kultúrpark=79</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kunyhó">
+            <annotation>
+               <documentation>kunyhó=80</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kút">
+            <annotation>
+               <documentation>kút=81</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="kültelek">
+            <annotation>
+               <documentation>kültelek=82</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lakóház">
+            <annotation>
+               <documentation>lakóház=83</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lakónegyed">
+            <annotation>
+               <documentation>lakónegyed=84</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lakópark">
+            <annotation>
+               <documentation>lakópark=177</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lakótelep">
+            <annotation>
+               <documentation>lakótelep=85</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lejáró">
+            <annotation>
+               <documentation>lejáró=86</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lejtő">
+            <annotation>
+               <documentation>lejtő=87</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="lépcső">
+            <annotation>
+               <documentation>lépcső=88</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="liget">
+            <annotation>
+               <documentation>liget=89</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="major">
+            <annotation>
+               <documentation>major=90</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="malom">
+            <annotation>
+               <documentation>malom=91</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="menedékház">
+            <annotation>
+               <documentation>menedékház=92</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="mélyút">
+            <annotation>
+               <documentation>mélyút=93</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="munkásszálló">
+            <annotation>
+               <documentation>munkásszálló=94</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="műút">
+            <annotation>
+               <documentation>műút=95</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="oldal">
+            <annotation>
+               <documentation>oldal=96</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="orom">
+            <annotation>
+               <documentation>orom=97</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="őrház">
+            <annotation>
+               <documentation>őrház=98</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="őrházak">
+            <annotation>
+               <documentation>őrházak=99</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="őrházlak">
+            <annotation>
+               <documentation>őrházlak=100</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="park">
+            <annotation>
+               <documentation>park=101</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="parkja">
+            <annotation>
+               <documentation>parkja=102</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="part">
+            <annotation>
+               <documentation>part=103</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="pálya">
+            <annotation>
+               <documentation>pálya=104</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="pályaudvar">
+            <annotation>
+               <documentation>pályaudvar=105</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="piac">
+            <annotation>
+               <documentation>piac=106</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="pihenő">
+            <annotation>
+               <documentation>pihenő=107</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="pince">
+            <annotation>
+               <documentation>pince=108</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="pincesor">
+            <annotation>
+               <documentation>pincesor=109</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="puszta">
+            <annotation>
+               <documentation>puszta=110</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="rakpart">
+            <annotation>
+               <documentation>rakpart=111</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="repülőtér">
+            <annotation>
+               <documentation>repülőtér=112</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="rész">
+            <annotation>
+               <documentation>rész=113</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="rét">
+            <annotation>
+               <documentation>rét=114</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sarok">
+            <annotation>
+               <documentation>sarok=115</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sánc">
+            <annotation>
+               <documentation>sánc=116</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sávház">
+            <annotation>
+               <documentation>sávház=117</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sétány">
+            <annotation>
+               <documentation>sétány=118</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sor">
+            <annotation>
+               <documentation>sor=119</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sora">
+            <annotation>
+               <documentation>sora=120</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sportpálya">
+            <annotation>
+               <documentation>sportpálya=121</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sporttelep">
+            <annotation>
+               <documentation>sporttelep=122</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="stadion">
+            <annotation>
+               <documentation>stadion=123</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="strandfürdő">
+            <annotation>
+               <documentation>strandfürdő=124</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sugárút">
+            <annotation>
+               <documentation>sugárút=125</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szállás">
+            <annotation>
+               <documentation>szállás=126</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szállások">
+            <annotation>
+               <documentation>szállások=127</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szer">
+            <annotation>
+               <documentation>szer=128</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szél">
+            <annotation>
+               <documentation>szél=129</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="sziget">
+            <annotation>
+               <documentation>sziget=130</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szivattyútelep">
+            <annotation>
+               <documentation>szivattyútelep=131</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szőlő">
+            <annotation>
+               <documentation>szőlő=132</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szőlőhegy">
+            <annotation>
+               <documentation>szőlőhegy=133</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="szőlők">
+            <annotation>
+               <documentation>szőlők=134</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tag">
+            <annotation>
+               <documentation>tag=135</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tanya">
+            <annotation>
+               <documentation>tanya=136</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tanyák">
+            <annotation>
+               <documentation>tanyák=137</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="telep">
+            <annotation>
+               <documentation>telep=138</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="temető">
+            <annotation>
+               <documentation>temető=139</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tere">
+            <annotation>
+               <documentation>tere=140</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tető">
+            <annotation>
+               <documentation>tető=141</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="télikikötő">
+            <annotation>
+               <documentation>télikikötő=142</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="tömb">
+            <annotation>
+               <documentation>tömb=144</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="turistaház">
+            <annotation>
+               <documentation>turistaház=145</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="udvar">
+            <annotation>
+               <documentation>udvar=146</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="utak">
+            <annotation>
+               <documentation>utak=147</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="utcája">
+            <annotation>
+               <documentation>utcája=149</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="útja">
+            <annotation>
+               <documentation>útja=151</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="útőrház">
+            <annotation>
+               <documentation>útőrház=152</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="üdülő">
+            <annotation>
+               <documentation>üdülő=153</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="üdülő-part">
+            <annotation>
+               <documentation>üdülő-part=154</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="üdülő-sor">
+            <annotation>
+               <documentation>üdülő-sor=155</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="üdülő-telep">
+            <annotation>
+               <documentation>üdülő-telep=156</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vadaskert">
+            <annotation>
+               <documentation>vadaskert=157</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vadászház">
+            <annotation>
+               <documentation>vadászház=158</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vasútállomás">
+            <annotation>
+               <documentation>vasútállomás=159</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vasútimegálló">
+            <annotation>
+               <documentation>vasútimegálló=160</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vasútiőrház">
+            <annotation>
+               <documentation>vasútiőrház=161</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vasútsor">
+            <annotation>
+               <documentation>vasútsor=162</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vágóhíd">
+            <annotation>
+               <documentation>vágóhíd=163</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vár">
+            <annotation>
+               <documentation>vár=164</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="várkerület">
+            <annotation>
+               <documentation>várkerület=178</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="várköz">
+            <annotation>
+               <documentation>várköz=165</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="város">
+            <annotation>
+               <documentation>város=166</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vezetőút">
+            <annotation>
+               <documentation>vezetőút=167</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="villasor">
+            <annotation>
+               <documentation>villasor=168</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vitorláskikötő">
+            <annotation>
+               <documentation>vitorláskikötő=179</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="vízmű">
+            <annotation>
+               <documentation>vízmű=169</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="völgy">
+            <annotation>
+               <documentation>völgy=170</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="zsilip">
+            <annotation>
+               <documentation>zsilip=171</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="zug">
+            <annotation>
+               <documentation>zug=172</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="u.">
+            <annotation>
+               <documentation>u.=174</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="u">
+            <annotation>
+               <documentation>u=173</documentation>
+            </annotation>
+         </enumeration>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_NAV_F08_0A0001G001A">
+      <annotation>
+         <documentation>Enum értékek </documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="HU311500">
+            <annotation>
+               <documentation>HU311500=NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU211000">
+            <annotation>
+               <documentation>HU211000=NAV Baranya Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU521000">
+            <annotation>
+               <documentation>HU521000=NAV Békés Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU411000">
+            <annotation>
+               <documentation>HU411000=NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU511000">
+            <annotation>
+               <documentation>HU511000=NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU821000">
+            <annotation>
+               <documentation>HU821000=NAV Fejér Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU611000">
+            <annotation>
+               <documentation>HU611000=NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU711000">
+            <annotation>
+               <documentation>HU711000=NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU421000">
+            <annotation>
+               <documentation>HU421000=NAV Heves Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU321000">
+            <annotation>
+               <documentation>HU321000=NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU160000">
+            <annotation>
+               <documentation>HU160000=NAV Kelet-budapesti Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU102000">
+            <annotation>
+               <documentation>HU102000=NAV Kiemelt Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU621000">
+            <annotation>
+               <documentation>HU621000=NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU831000">
+            <annotation>
+               <documentation>HU831000=NAV Nógrád Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU811000">
+            <annotation>
+               <documentation>HU811000=NAV Pest Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU221000">
+            <annotation>
+               <documentation>HU221000=NAV Somogy Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU721000">
+            <annotation>
+               <documentation>HU721000=NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU231000">
+            <annotation>
+               <documentation>HU231000=NAV Tolna Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU911000">
+            <annotation>
+               <documentation>HU911000=NAV Vas Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU631000">
+            <annotation>
+               <documentation>HU631000=NAV Veszprém Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="HU921000">
+            <annotation>
+               <documentation>HU921000=NAV Zala Vármegyei Adó- és Vámigazgatósága</documentation>
+            </annotation>
+         </enumeration>
+      </restriction>
+   </simpleType>
+   <complexType name="Form_NAV_F08_Type">
+      <annotation>
+         <documentation>A teljes nyomtatvány NAV_F08 részbiztonylatának szerkezetét leíró típus.</documentation>
+      </annotation>
+      <sequence>
+         <element name="Block_120001"
+                  type="tns:Block_NAV_F08_120001_Type"
+                  minOccurs="0"
+                  meta:metaType="BlockMetaType">
+            <annotation>
+               <documentation>Azonosítás</documentation>
+            </annotation>
+         </element>
+         <element name="Block_120010"
+                  type="tns:Block_NAV_F08_120010_Type"
+                  minOccurs="0"
+                  meta:metaType="BlockMetaType">
+            <annotation>
+               <documentation>NAV_F08-01</documentation>
+            </annotation>
+         </element>
+         <element name="Attachment_1"
+                  type="baseForm:AttachmentType"
+                  minOccurs="0"
+                  maxOccurs="unbounded"
+                  meta:metaType="AttachmentMetaType">
+            <annotation>
+               <documentation>Csatolmány; File Extensions:*</documentation>
+            </annotation>
+         </element>
+         <element name="Attachment_2"
+                  type="baseForm:AttachmentType"
+                  minOccurs="0"
+                  maxOccurs="unbounded"
+                  meta:metaType="AttachmentMetaType">
+            <annotation>
+               <documentation>VAM_PDF_JPG; File Extensions:PDF;JPG;JPEG</documentation>
+            </annotation>
+         </element>
+      </sequence>
+   </complexType>
+   <complexType name="Block_NAV_F08_120001_Type">
+      <annotation>
+         <documentation>Azonosítás</documentation>
+      </annotation>
+      <all>
+         <element name="FieldGroup_120002"
+                  type="tns:FieldGroup_NAV_F08_120002_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Azonosító adatok</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="Block_NAV_F08_120010_Type">
+      <annotation>
+         <documentation>NAV_F08-01</documentation>
+      </annotation>
+      <all>
+         <element name="FieldGroup_120011"
+                  type="tns:FieldGroup_NAV_F08_120011_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Piaci érték/ ellenérték</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_NAV_F08_120002_Type">
+      <annotation>
+         <documentation>Azonosító adatok</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001F001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adószáma: (adoig)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Engedélyszáma: (engsz)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="13"/>
+                  <pattern value="[A-Z0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Név (nev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Irányítószám (irszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="4"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F005A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Város / Község (varos)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F006A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Közterület neve (kozternev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="254"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F007A"
+                  minOccurs="0"
+                  type="tns:Enum_NAV_F08_0A0001F007A"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Közterület jellege (kozterjelleg)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001F008A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Házszám (hsz)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F009A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Épület (ep)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F010A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Lépcsőház (lh)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F011A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Emelet (em)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F012A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Ajtó (ajto)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G001A"
+                  minOccurs="0"
+                  type="tns:Enum_NAV_F08_0A0001G001A"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Címzett szerv: (cimzett_szerv)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001G002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (cimzett_szerv_név)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="250"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (apehterkod)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adatszolgáltatást meghatározó döntés iktatószáma : (iktatószám)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G005A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Időszak: (év hó) (F08_időszak)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="3"/>
+                  <maxLength value="6"/>
+                  <pattern value="20[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001H001A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Hiánypótlás (bHIANYPOTLAS)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001H002A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Javítás (bJAVITAS)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001H003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Hivatkozott ügyszám: (hivugyszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001I001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Helység (kelthely)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001I002A"
+                  minOccurs="0"
+                  type="xs:date"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Kelt (keltdat)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001I003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Bejelentő azonosító (bejadoazon)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_NAV_F08_120011_Type">
+      <annotation>
+         <documentation>Piaci érték/ ellenérték</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0B0001C001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (___38308)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (___38309)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0001AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev01)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Alumínium"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0001BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz01)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7602"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0001CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny01)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0002AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev02)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Antimon"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0002BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz02)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8110"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0002CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny02)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0003AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev03)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Bizmut"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0003BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz03)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8106"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0003CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny03)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0004AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev04)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Cink"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0004BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz04)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7902"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0004CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny04)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0005AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev05)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Cirkónium"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0005BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz05)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8109"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0005CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny05)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0006AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev06)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Kadmium"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0006BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz06)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8107"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0006CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny06)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0007AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev07)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Kobalt"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0007BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz07)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8105"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0007CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny07)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0008AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev08)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Króm és Vanádium"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0008BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz08)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8112"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0008CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny08)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0009AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev09)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Magnézium"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0009BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz09)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8104"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0009CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny09)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0010AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev10)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Mangán"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0010BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz10)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8111"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0010CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny10)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0011AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev11)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Molibdén"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0011BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz11)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8102"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0011CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny11)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0012AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev12)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Nikkel"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0012BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz12)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7503"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0012CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny12)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0013AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev13)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Ólom"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0013BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz13)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7802"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0013CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny13)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0014AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev14)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Ón"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0014BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz14)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8002"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0014CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny14)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0015AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev15)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Réz"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0015BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz15)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7404"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0015CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny15)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0016AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev16)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Tantál"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0016BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz16)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8103"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0016CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny16)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0017AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev17)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Titán"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0017BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz17)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8108"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0017CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny17)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0018AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev18)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Vas"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0018BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz18)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="7204"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0018CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny18)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0019AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev19)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Vegyes fém"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0019BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz19)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="0000"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0019CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny19)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0020AA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Fémkereskedelmi engedélyköteles anyag (fémekr_anyag_megnev20)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Wolfram"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0020BA"
+                  minOccurs="1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (fémekr_anyag_vtsz20)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="8101"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0B0001C0020CA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték (fémekr_anyag_menny20)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+</schema>

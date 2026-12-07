@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_F08" info="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" mainDocumentId="NAV_F08" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_F08" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" webName="NAV_F08" webOnell="false">
+    <Form id="NAV_F08" name="NAV_F08" webDefaultLength="4" webInfo="Fémkereskedelmi engedélyköteles anyag vételárával, illetve a kifizetett ellenértékkel kapcsolatos írásbeli nyilatkozattétel" webName="NAV_F08">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+            <ATTACHEMENT id="1" description="Csatolmány" required="0" min_count="0" max_count="0" file_extensions="*"/>
+            <ATTACHEMENT id="2" description="VAM_PDF_JPG" required="0" min_count="0" max_count="0" file_extensions="PDF;JPG;JPEG"/>
+        </Attachements>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Azonosító adatok" wId="FG1">
+            <Fid>0A0001F001A</Fid>
+            <Fid>0A0001F002A</Fid>
+            <Fid>0A0001F003A</Fid>
+            <Fid>0A0001F004A</Fid>
+            <Fid>0A0001F005A</Fid>
+            <Fid>0A0001F006A</Fid>
+            <Fid>0A0001F007A</Fid>
+            <Fid>0A0001F008A</Fid>
+            <Fid>0A0001F009A</Fid>
+            <Fid>0A0001F010A</Fid>
+            <Fid>0A0001F011A</Fid>
+            <Fid>0A0001F012A</Fid>
+            <Fid>0A0001G001A</Fid>
+            <Fid>0A0001G002A</Fid>
+            <Fid>0A0001G003A</Fid>
+            <Fid>0A0001G004A</Fid>
+            <Fid>0A0001G005A</Fid>
+            <Fid>0A0001H001A</Fid>
+            <Fid>0A0001H002A</Fid>
+            <Fid>0A0001H003A</Fid>
+            <Fid>120007</Fid>
+            <Fid>0A0001I001A</Fid>
+            <Fid>0A0001I002A</Fid>
+            <Fid>0A0001I003A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001F001A" label="Adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoig" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" help="D_36667.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001F002A" label="Engedélyszáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="engsz" webLength="3" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_38228.html" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP">
+                        <Field id="120008" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="3" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP" wId="FG1_G1_I1_IG4">
+                        <Field id="0A0001F003A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="9" wId="FG1_G1_I1_IG4_F1" calculated="false" default="false" help="D_38175.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP">
+                        <Field id="120009" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG6">
+                        <Field id="0A0001F004A" label="Irányítószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="irszam" webLength="2" wId="FG1_G1_I1_IG6_F1" calculated="false" default="false" help="D_36677.html" irids="3" mask="####" maxLength="4" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG1_G1_I1_IG7">
+                        <Field id="0A0001F005A" label="Város / Község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="varos" webLength="7" wId="FG1_G1_I1_IG7_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G1_I1_IG8">
+                        <Field id="0A0001F006A" label="Közterület neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kozternev" webLength="5" wId="FG1_G1_I1_IG8_F1" calculated="false" default="false" irids="8" maxLength="254" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG9">
+                        <Field id="0A0001F007A" label="Közterület jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="kozterjelleg" webLength="2" wId="FG1_G1_I1_IG9_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="50" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG10">
+                        <Field id="0A0001F008A" label="Házszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="hsz" webLength="1" wId="FG1_G1_I1_IG10_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG11">
+                        <Field id="0A0001F009A" label="Épület" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ep" webLength="1" wId="FG1_G1_I1_IG11_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG12">
+                        <Field id="0A0001F010A" label="Lépcsőház" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="lh" webLength="1" wId="FG1_G1_I1_IG12_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG13">
+                        <Field id="0A0001F011A" label="Emelet" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="em" webLength="1" wId="FG1_G1_I1_IG13_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G1_I1_IG14">
+                        <Field id="0A0001F012A" label="Ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ajto" webLength="1" wId="FG1_G1_I1_IG14_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001G001A" label="Címzett szerv:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="cimzett_szerv" webLength="3" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_38236.html" irids="8" maxLength="8" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG1_G2_I1_IG2">
+                        <Field id="0A0001G002A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="cimzett_szerv_név" webLength="7" wId="FG1_G2_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="250" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G2_I1_IG3">
+                        <Field id="0A0001G003A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="apehterkod" webLength="1" wId="FG1_G2_I1_IG3_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G2_I1_IG4">
+                        <Field id="0A0001G004A" label="Adatszolgáltatást meghatározó döntés iktatószáma :" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="iktatószám" webLength="4" wId="FG1_G2_I1_IG4_F1" calculated="false" default="false" help="D_38240.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G2_I1_IG5">
+                        <Field id="0A0001G005A" label="Időszak: (év hó)" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F08_időszak" webLength="2" wId="FG1_G2_I1_IG5_F1" calculated="false" default="false" help="D_446.html" irids="3" mask="20##.##" maxLength="7" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G3">
+                <Layout type="INLINE" wId="FG1_G3_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP_HORIZONTAL" wId="FG1_G3_I1_IGH1">
+                        <Field id="0A0001H001A" label="Hiánypótlás" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="bHIANYPOTLAS" webLength="1" wId="FG1_G3_I1_IGH1_F1" calculated="false" default="false" help="D_5139.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP_HORIZONTAL" wId="FG1_G3_I1_IGH2">
+                        <Field id="0A0001H002A" label="Javítás" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="bJAVITAS" webLength="1" wId="FG1_G3_I1_IGH2_F1" calculated="false" default="false" help="D_34306.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG1_G3_I1_IGH3">
+                        <Field id="0A0001H003A" label="Hivatkozott ügyszám:" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="hivugyszam" webLength="2" wId="FG1_G3_I1_IGH3_F1" calculated="false" default="false" help="D_5140.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G4">
+                <Layout type="INLINE" wId="FG1_G4_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_G4_I1_IG1">
+                        <Field id="120007" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek." mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="12" wId="FG1_G4_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G4_I1_IG2">
+                        <Field id="0A0001I001A" label="Helység" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kelthely" webLength="4" wId="FG1_G4_I1_IG2_F1" calculated="false" default="false" help="D_4134.html" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G4_I1_IG3">
+                        <Field id="0A0001I002A" label="Kelt" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="keltdat" webLength="2" wId="FG1_G4_I1_IG3_F1" calculated="true" default="false" help="D_4135.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G4_I1_IG4">
+                        <Field id="0A0001I003A" label="Bejelentő azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="bejadoazon" webLength="2" wId="FG1_G4_I1_IG4_F1" calculated="false" default="false" help="D_5157.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120011" name="Piaci érték/ ellenérték" wId="FG2">
+            <Fid>120013</Fid>
+            <Fid>120014</Fid>
+            <Fid>120018</Fid>
+            <Fid>0B0001C001A</Fid>
+            <Fid>0B0001C002A</Fid>
+            <Fid>0B0001C0001AA</Fid>
+            <Fid>0B0001C0001BA</Fid>
+            <Fid>0B0001C0001CA</Fid>
+            <Fid>0B0001C0002AA</Fid>
+            <Fid>0B0001C0002BA</Fid>
+            <Fid>0B0001C0002CA</Fid>
+            <Fid>0B0001C0003AA</Fid>
+            <Fid>0B0001C0003BA</Fid>
+            <Fid>0B0001C0003CA</Fid>
+            <Fid>0B0001C0004AA</Fid>
+            <Fid>0B0001C0004BA</Fid>
+            <Fid>0B0001C0004CA</Fid>
+            <Fid>0B0001C0005AA</Fid>
+            <Fid>0B0001C0005BA</Fid>
+            <Fid>0B0001C0005CA</Fid>
+            <Fid>0B0001C0006AA</Fid>
+            <Fid>0B0001C0006BA</Fid>
+            <Fid>0B0001C0006CA</Fid>
+            <Fid>0B0001C0007AA</Fid>
+            <Fid>0B0001C0007BA</Fid>
+            <Fid>0B0001C0007CA</Fid>
+            <Fid>0B0001C0008AA</Fid>
+            <Fid>0B0001C0008BA</Fid>
+            <Fid>0B0001C0008CA</Fid>
+            <Fid>0B0001C0009AA</Fid>
+            <Fid>0B0001C0009BA</Fid>
+            <Fid>0B0001C0009CA</Fid>
+            <Fid>0B0001C0010AA</Fid>
+            <Fid>0B0001C0010BA</Fid>
+            <Fid>0B0001C0010CA</Fid>
+            <Fid>0B0001C0011AA</Fid>
+            <Fid>0B0001C0011BA</Fid>
+            <Fid>0B0001C0011CA</Fid>
+            <Fid>0B0001C0012AA</Fid>
+            <Fid>0B0001C0012BA</Fid>
+            <Fid>0B0001C0012CA</Fid>
+            <Fid>0B0001C0013AA</Fid>
+            <Fid>0B0001C0013BA</Fid>
+            <Fid>0B0001C0013CA</Fid>
+            <Fid>0B0001C0014AA</Fid>
+            <Fid>0B0001C0014BA</Fid>
+            <Fid>0B0001C0014CA</Fid>
+            <Fid>0B0001C0015AA</Fid>
+            <Fid>0B0001C0015BA</Fid>
+            <Fid>0B0001C0015CA</Fid>
+            <Fid>0B0001C0016AA</Fid>
+            <Fid>0B0001C0016BA</Fid>
+            <Fid>0B0001C0016CA</Fid>
+            <Fid>0B0001C0017AA</Fid>
+            <Fid>0B0001C0017BA</Fid>
+            <Fid>0B0001C0017CA</Fid>
+            <Fid>0B0001C0018AA</Fid>
+            <Fid>0B0001C0018BA</Fid>
+            <Fid>0B0001C0018CA</Fid>
+            <Fid>0B0001C0019AA</Fid>
+            <Fid>0B0001C0019BA</Fid>
+            <Fid>0B0001C0019CA</Fid>
+            <Fid>0B0001C0020AA</Fid>
+            <Fid>0B0001C0020BA</Fid>
+            <Fid>0B0001C0020CA</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG2_G1_V1">
+                    <Field id="120013" label="A Kormányrendelet 15. § (6) bekezdésében foglaltak alapján a hulladékgazdálkodási koncessziós társaság a hulladékgazdálkodási intézményi résztevékenység hatálya alá tartozó fémkereskedelmi engedélyköteles anyag tekintetében kifizetett ellenérték vonatkozásában írásbeli nyilatkozatot tesz legkésőbb a tárgyhónapot követő hónap második munkanapjáig a fémkereskedelmi hatóság részére.  " mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="12" wId="FG2_G1_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG2_V2">
+                <Field id="120014" label="A Fémkereskedelmi engedélyköteles anyagokra vonatkozó piaci érték/ kifizetett ellenérték " mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="12" wId="FG2_V2_F1" calculated="false" default="false" irids="0" metaType="0"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G3">
+                <Layout type="INLINE" wId="FG2_G3_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG2_G3_I1_IG1">
+                        <Field id="120018" label="Időszak" mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="1" wId="FG2_G3_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG2_G3_I1_IG2">
+                        <Field id="0B0001C001A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="___38308" webLength="1" wId="FG2_G3_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG2_G3_I1_IG3">
+                        <Field id="0B0001C002A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="___38309" webLength="1" wId="FG2_G3_I1_IG3_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G4">
+                <Layout type="INLINE" wId="FG2_G4_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG1">
+                        <Field id="0B0001C0001AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev01" webLength="4" wId="FG2_G4_I1_IG1_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG2">
+                        <Field id="0B0001C0001BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz01" webLength="4" wId="FG2_G4_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG3">
+                        <Field id="0B0001C0001CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny01" webLength="4" wId="FG2_G4_I1_IG3_F1" calculated="false" default="false" help="D_38245.html" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG4">
+                        <Field id="0B0001C0002AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev02" webLength="4" wId="FG2_G4_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG5">
+                        <Field id="0B0001C0002BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz02" webLength="4" wId="FG2_G4_I1_IG5_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG6">
+                        <Field id="0B0001C0002CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny02" webLength="4" wId="FG2_G4_I1_IG6_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG7">
+                        <Field id="0B0001C0003AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev03" webLength="4" wId="FG2_G4_I1_IG7_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG8">
+                        <Field id="0B0001C0003BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz03" webLength="4" wId="FG2_G4_I1_IG8_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG9">
+                        <Field id="0B0001C0003CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny03" webLength="4" wId="FG2_G4_I1_IG9_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG10">
+                        <Field id="0B0001C0004AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev04" webLength="4" wId="FG2_G4_I1_IG10_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG11">
+                        <Field id="0B0001C0004BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz04" webLength="4" wId="FG2_G4_I1_IG11_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG12">
+                        <Field id="0B0001C0004CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny04" webLength="4" wId="FG2_G4_I1_IG12_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG13">
+                        <Field id="0B0001C0005AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev05" webLength="4" wId="FG2_G4_I1_IG13_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG14">
+                        <Field id="0B0001C0005BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz05" webLength="4" wId="FG2_G4_I1_IG14_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG15">
+                        <Field id="0B0001C0005CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny05" webLength="4" wId="FG2_G4_I1_IG15_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG16">
+                        <Field id="0B0001C0006AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev06" webLength="4" wId="FG2_G4_I1_IG16_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG17">
+                        <Field id="0B0001C0006BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz06" webLength="4" wId="FG2_G4_I1_IG17_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG18">
+                        <Field id="0B0001C0006CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny06" webLength="4" wId="FG2_G4_I1_IG18_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG19">
+                        <Field id="0B0001C0007AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev07" webLength="4" wId="FG2_G4_I1_IG19_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG20">
+                        <Field id="0B0001C0007BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz07" webLength="4" wId="FG2_G4_I1_IG20_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG21">
+                        <Field id="0B0001C0007CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny07" webLength="4" wId="FG2_G4_I1_IG21_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG22">
+                        <Field id="0B0001C0008AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev08" webLength="4" wId="FG2_G4_I1_IG22_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG23">
+                        <Field id="0B0001C0008BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz08" webLength="4" wId="FG2_G4_I1_IG23_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG24">
+                        <Field id="0B0001C0008CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny08" webLength="4" wId="FG2_G4_I1_IG24_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG25">
+                        <Field id="0B0001C0009AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev09" webLength="4" wId="FG2_G4_I1_IG25_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG26">
+                        <Field id="0B0001C0009BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz09" webLength="4" wId="FG2_G4_I1_IG26_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG27">
+                        <Field id="0B0001C0009CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny09" webLength="4" wId="FG2_G4_I1_IG27_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG28">
+                        <Field id="0B0001C0010AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev10" webLength="4" wId="FG2_G4_I1_IG28_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG29">
+                        <Field id="0B0001C0010BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz10" webLength="4" wId="FG2_G4_I1_IG29_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG30">
+                        <Field id="0B0001C0010CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny10" webLength="4" wId="FG2_G4_I1_IG30_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG31">
+                        <Field id="0B0001C0011AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev11" webLength="4" wId="FG2_G4_I1_IG31_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG32">
+                        <Field id="0B0001C0011BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz11" webLength="4" wId="FG2_G4_I1_IG32_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG33">
+                        <Field id="0B0001C0011CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny11" webLength="4" wId="FG2_G4_I1_IG33_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG34">
+                        <Field id="0B0001C0012AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev12" webLength="4" wId="FG2_G4_I1_IG34_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG35">
+                        <Field id="0B0001C0012BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz12" webLength="4" wId="FG2_G4_I1_IG35_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG36">
+                        <Field id="0B0001C0012CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny12" webLength="4" wId="FG2_G4_I1_IG36_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG37">
+                        <Field id="0B0001C0013AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev13" webLength="4" wId="FG2_G4_I1_IG37_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG38">
+                        <Field id="0B0001C0013BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz13" webLength="4" wId="FG2_G4_I1_IG38_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG39">
+                        <Field id="0B0001C0013CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny13" webLength="4" wId="FG2_G4_I1_IG39_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG40">
+                        <Field id="0B0001C0014AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev14" webLength="4" wId="FG2_G4_I1_IG40_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG41">
+                        <Field id="0B0001C0014BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz14" webLength="4" wId="FG2_G4_I1_IG41_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG42">
+                        <Field id="0B0001C0014CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny14" webLength="4" wId="FG2_G4_I1_IG42_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG43">
+                        <Field id="0B0001C0015AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev15" webLength="4" wId="FG2_G4_I1_IG43_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG44">
+                        <Field id="0B0001C0015BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz15" webLength="4" wId="FG2_G4_I1_IG44_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG45">
+                        <Field id="0B0001C0015CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny15" webLength="4" wId="FG2_G4_I1_IG45_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG46">
+                        <Field id="0B0001C0016AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev16" webLength="4" wId="FG2_G4_I1_IG46_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG47">
+                        <Field id="0B0001C0016BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz16" webLength="4" wId="FG2_G4_I1_IG47_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG48">
+                        <Field id="0B0001C0016CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny16" webLength="4" wId="FG2_G4_I1_IG48_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG49">
+                        <Field id="0B0001C0017AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev17" webLength="4" wId="FG2_G4_I1_IG49_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG50">
+                        <Field id="0B0001C0017BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz17" webLength="4" wId="FG2_G4_I1_IG50_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG51">
+                        <Field id="0B0001C0017CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny17" webLength="4" wId="FG2_G4_I1_IG51_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG52">
+                        <Field id="0B0001C0018AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev18" webLength="4" wId="FG2_G4_I1_IG52_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG53">
+                        <Field id="0B0001C0018BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz18" webLength="4" wId="FG2_G4_I1_IG53_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG54">
+                        <Field id="0B0001C0018CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny18" webLength="4" wId="FG2_G4_I1_IG54_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG55">
+                        <Field id="0B0001C0019AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev19" webLength="4" wId="FG2_G4_I1_IG55_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG56">
+                        <Field id="0B0001C0019BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz19" webLength="4" wId="FG2_G4_I1_IG56_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG57">
+                        <Field id="0B0001C0019CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny19" webLength="4" wId="FG2_G4_I1_IG57_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG58">
+                        <Field id="0B0001C0020AA" label="Fémkereskedelmi engedélyköteles anyag" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_megnev20" webLength="4" wId="FG2_G4_I1_IG58_F1" calculated="true" default="false" irids="8" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG59">
+                        <Field id="0B0001C0020BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_vtsz20" webLength="4" wId="FG2_G4_I1_IG59_F1" calculated="true" default="false" irids="8" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G4_I1_IG60">
+                        <Field id="0B0001C0020CA" label="Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="fémekr_anyag_menny20" webLength="4" wId="FG2_G4_I1_IG60_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="12" id="120014" label="A Fémkereskedelmi engedélyköteles anyagokra vonatkozó piaci érték/ kifizetett ellenérték "/>
+        <GuiLabel grid="12" id="120007" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek."/>
+        <GuiLabel grid="1" id="120018" label="Időszak"/>
+        <GuiLabel grid="12" id="120013" label="A Kormányrendelet 15. § (6) bekezdésében foglaltak alapján a hulladékgazdálkodási koncessziós társaság a hulladékgazdálkodási intézményi résztevékenység hatálya alá tartozó fémkereskedelmi engedélyköteles anyag tekintetében kifizetett ellenérték vonatkozásában írásbeli nyilatkozatot tesz legkésőbb a tárgyhónapot követő hónap második munkanapjáig a fémkereskedelmi hatóság részére.  "/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosítás" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120010.html" id="120010" leaf="true" name="NAV_F08-01" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120010"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>99</CalcId>
+            <CalcId>127</CalcId>
+            <CalcId>128</CalcId>
+            <Msg>A Hiánypótlás és a Javítás mező is jelölésre került!   (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101</CalcId>
+            <Msg>A Hivatkozott ügyszám mező kitöltésre került, de a Hiánypótlás, vagy a Javítás mező egyike sem nem került jelölésre!  (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>102</CalcId>
+            <Msg>A Hivatkozott ügyszám mező nem került kitöltésre, de a Hiánypótlás, vagy a Javítás mezők egyike  jelölésre került!  (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>156</CalcId>
+            <Msg>A Dátum mező kitöltése kötelező!  (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>157</CalcId>
+            <Msg>A Dátum mező   kitöltése  teljes hosszon kötelező!  (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>155</CalcId>
+            <Msg>[Nyomtatvány] kitöltött ( keltdat ) =&gt; jódátum ( keltdat ) (Hibakód=&lt;155/&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>35</CalcId>
+            <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>125</CalcId>
+            <Msg>Az adószám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>154</CalcId>
+            <Msg>Az adószám mező kitöltése kötelező!  (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>53</CalcId>
+            <Msg>Az engedélyszám hibás!  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>126</CalcId>
+            <Msg>Az engedélyszám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>106</CalcId>
+            <Msg>A Neve mező kitöltése kötelező!   (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>107</CalcId>
+            <Msg>A székhelye/telephelye címénél az Irányítószám mezőt kötelező kitölteni!    (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>118</CalcId>
+            <Msg>A székhelye/telephelye címénél az Irányítószám mező minden karakterét kötelező kitölteni!   (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>108</CalcId>
+            <Msg>A székhelye/telephelye címénél a Város/község mezőt kötelező kitölteni!    (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>114</CalcId>
+            <Msg>A székhelye/telephelye címénél a közterület neve mezőt kötelező kitölteni!    (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="fatalerror">
+            <CalcId>115</CalcId>
+            <Msg>A székhelye/telephelye címénél a Közterület jellege mezőt kötelező kitölteni!     (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="fatalerror">
+            <CalcId>109</CalcId>
+            <Msg>A székhelye/telephelye címénél a Házszám mezőt kötelező kitölteni!   (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>110</CalcId>
+            <Msg>A székhelye/telephelye címénél az Épület mező nincs  kitöltve.  (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="warning">
+            <CalcId>111</CalcId>
+            <Msg>A székhelye/telephelye címénél a Lépcsőház mező nincs  kitöltve.  (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="warning">
+            <CalcId>112</CalcId>
+            <Msg>A székhelye/telephelye címénél az Emelet mező nincs  kitöltve.   (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="warning">
+            <CalcId>113</CalcId>
+            <Msg>A székhelye/telephelye címénél az Ajtó mező nincs kitöltve. (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="fatalerror">
+            <CalcId>105</CalcId>
+            <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma  és a kiválasztott Címzett szerv nincs összhangban egymással.   (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>119</CalcId>
+            <Msg>A székhelye/telephelye címnél a Címzett szerv mezőt kötelező kitölteni!   (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>116</CalcId>
+            <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma hibás.  (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>117</CalcId>
+            <Msg>Az Adatszolgáltatást meghatározó döntés iktatószáma mező fémkereskedő esetében kitöltendő!   (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="fatalerror">
+            <CalcId>161</CalcId>
+            <Msg>Az Időszak mezőben megadott időszak későbbi, mint a kitöltés aktuális dátuma!  (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="fatalerror">
+            <CalcId>162</CalcId>
+            <Msg>Érvénytele dátum!  (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>120</CalcId>
+            <Msg>Az Időszak mező nem került kitöltésre.  (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>121</CalcId>
+            <Msg>Az Időszak mező nem teljes hosszban került kitöltésre!  (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>32</CalcId>
+            <Msg>A Hivatkozott ügyszám mezőben feltüntett ügyszám hibás!   (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>129</CalcId>
+            <Msg>A Helység mező kitöltése kötelező!  (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>31</CalcId>
+            <Msg>A Bejelentő azonosító mező mezőben feltüntett azonosító hibás. (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>132</CalcId>
+            <Msg>A bejelentő azonosító mezőt kötelező kitölteni.  (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="fatalerror">
+            <CalcId>133</CalcId>
+            <CalcId>134</CalcId>
+            <CalcId>135</CalcId>
+            <CalcId>136</CalcId>
+            <CalcId>137</CalcId>
+            <CalcId>138</CalcId>
+            <CalcId>139</CalcId>
+            <CalcId>140</CalcId>
+            <CalcId>141</CalcId>
+            <CalcId>142</CalcId>
+            <CalcId>143</CalcId>
+            <CalcId>144</CalcId>
+            <CalcId>145</CalcId>
+            <CalcId>146</CalcId>
+            <CalcId>147</CalcId>
+            <CalcId>148</CalcId>
+            <CalcId>149</CalcId>
+            <CalcId>150</CalcId>
+            <CalcId>151</CalcId>
+            <CalcId>152</CalcId>
+            <Msg>A Jogi személyeket érintő fémkereskedelmi engedélyköteles anyag vételára/ a koncessziós társaság által kifizetett ellenérték nem mindegyik fémkereskedelmi engedélyköteles anyag vonatkozásában került kitöltésre! (Hibakód=&lt;M050&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="fatalerror">
+            <CalcId>158</CalcId>
+            <Msg>A  Dátum mezőben megadott dátum nem lehet korábbi, mint a kitöltés aktuális dátuma!  (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>100015</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100016</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <ValuesList id="-2034895441" index="1">
+            <List>utca=148</List>
+            <List>út=150</List>
+            <List>tér=143</List>
+            <List>köz=78</List>
+            <List>akna=2</List>
+            <List>akna-alsó=3</List>
+            <List>akna-felső=4</List>
+            <List>alagút=5</List>
+            <List>alsórakpart=6</List>
+            <List>arborétum=7</List>
+            <List>autópálya=175</List>
+            <List>autóút=8</List>
+            <List>állat- és növ.kert=9</List>
+            <List>állomás=10</List>
+            <List>árnyék=11</List>
+            <List>árok=12</List>
+            <List>átjáró=13</List>
+            <List>barakképület=14</List>
+            <List>barlang=15</List>
+            <List>bánya=16</List>
+            <List>bányatelep=17</List>
+            <List>bástya=18</List>
+            <List>bástyája=19</List>
+            <List>bejáró=20</List>
+            <List>bekötőút=21</List>
+            <List>csárda=22</List>
+            <List>csónakházak=23</List>
+            <List>domb=24</List>
+            <List>dűlő=25</List>
+            <List>dűlősor=26</List>
+            <List>dűlőterület=27</List>
+            <List>dűlőút=28</List>
+            <List>egyetemváros=29</List>
+            <List>egyéb=30</List>
+            <List>elágazás=31</List>
+            <List>emlékút=32</List>
+            <List>erdészház=33</List>
+            <List>erdészlak=34</List>
+            <List>erdő=35</List>
+            <List>erdősor=36</List>
+            <List>fasor=37</List>
+            <List>fasora=38</List>
+            <List>felső=39</List>
+            <List>forduló=40</List>
+            <List>föld=41</List>
+            <List>főmérnökség=42</List>
+            <List>főtér=43</List>
+            <List>főút=44</List>
+            <List>gát=45</List>
+            <List>gátőrház=46</List>
+            <List>gátsor=47</List>
+            <List>gyár=48</List>
+            <List>gyártelep=49</List>
+            <List>gyárváros=50</List>
+            <List>gyümölcsös=51</List>
+            <List>hajóállomás=176</List>
+            <List>határsor=52</List>
+            <List>határút=53</List>
+            <List>ház=54</List>
+            <List>hegy=55</List>
+            <List>hegyhát=56</List>
+            <List>hegyhátdűlő=57</List>
+            <List>hegyhátköz=58</List>
+            <List>hídfő=59</List>
+            <List>hrsz.=61</List>
+            <List>iskola=60</List>
+            <List>játszótér=62</List>
+            <List>kapu=63</List>
+            <List>kastély=64</List>
+            <List>kert=65</List>
+            <List>kertsor=66</List>
+            <List>kilátó=67</List>
+            <List>kioszk=68</List>
+            <List>kocsiszín=69</List>
+            <List>kolónia=70</List>
+            <List>korzó=71</List>
+            <List>kör=72</List>
+            <List>körönd=73</List>
+            <List>körtér=74</List>
+            <List>körút=75</List>
+            <List>körvasútsor=76</List>
+            <List>körzet=77</List>
+            <List>kultúrpark=79</List>
+            <List>kunyhó=80</List>
+            <List>kút=81</List>
+            <List>kültelek=82</List>
+            <List>lakóház=83</List>
+            <List>lakónegyed=84</List>
+            <List>lakópark=177</List>
+            <List>lakótelep=85</List>
+            <List>lejáró=86</List>
+            <List>lejtő=87</List>
+            <List>lépcső=88</List>
+            <List>liget=89</List>
+            <List>major=90</List>
+            <List>malom=91</List>
+            <List>menedékház=92</List>
+            <List>mélyút=93</List>
+            <List>munkásszálló=94</List>
+            <List>műút=95</List>
+            <List>oldal=96</List>
+            <List>orom=97</List>
+            <List>őrház=98</List>
+            <List>őrházak=99</List>
+            <List>őrházlak=100</List>
+            <List>park=101</List>
+            <List>parkja=102</List>
+            <List>part=103</List>
+            <List>pálya=104</List>
+            <List>pályaudvar=105</List>
+            <List>piac=106</List>
+            <List>pihenő=107</List>
+            <List>pince=108</List>
+            <List>pincesor=109</List>
+            <List>puszta=110</List>
+            <List>rakpart=111</List>
+            <List>repülőtér=112</List>
+            <List>rész=113</List>
+            <List>rét=114</List>
+            <List>sarok=115</List>
+            <List>sánc=116</List>
+            <List>sávház=117</List>
+            <List>sétány=118</List>
+            <List>sor=119</List>
+            <List>sora=120</List>
+            <List>sportpálya=121</List>
+            <List>sporttelep=122</List>
+            <List>stadion=123</List>
+            <List>strandfürdő=124</List>
+            <List>sugárút=125</List>
+            <List>szállás=126</List>
+            <List>szállások=127</List>
+            <List>szer=128</List>
+            <List>szél=129</List>
+            <List>sziget=130</List>
+            <List>szivattyútelep=131</List>
+            <List>szőlő=132</List>
+            <List>szőlőhegy=133</List>
+            <List>szőlők=134</List>
+            <List>tag=135</List>
+            <List>tanya=136</List>
+            <List>tanyák=137</List>
+            <List>telep=138</List>
+            <List>temető=139</List>
+            <List>tere=140</List>
+            <List>tető=141</List>
+            <List>télikikötő=142</List>
+            <List>tömb=144</List>
+            <List>turistaház=145</List>
+            <List>udvar=146</List>
+            <List>utak=147</List>
+            <List>utcája=149</List>
+            <List>útja=151</List>
+            <List>útőrház=152</List>
+            <List>üdülő=153</List>
+            <List>üdülő-part=154</List>
+            <List>üdülő-sor=155</List>
+            <List>üdülő-telep=156</List>
+            <List>vadaskert=157</List>
+            <List>vadászház=158</List>
+            <List>vasútállomás=159</List>
+            <List>vasútimegálló=160</List>
+            <List>vasútiőrház=161</List>
+            <List>vasútsor=162</List>
+            <List>vágóhíd=163</List>
+            <List>vár=164</List>
+            <List>várkerület=178</List>
+            <List>várköz=165</List>
+            <List>város=166</List>
+            <List>vezetőút=167</List>
+            <List>villasor=168</List>
+            <List>vitorláskikötő=179</List>
+            <List>vízmű=169</List>
+            <List>völgy=170</List>
+            <List>zsilip=171</List>
+            <List>zug=172</List>
+            <List>u.=174</List>
+            <List>u=173</List>
+            <Value>utca</Value>
+            <Value>út</Value>
+            <Value>tér</Value>
+            <Value>köz</Value>
+            <Value>akna</Value>
+            <Value>akna-alsó</Value>
+            <Value>akna-felső</Value>
+            <Value>alagút</Value>
+            <Value>alsórakpart</Value>
+            <Value>arborétum</Value>
+            <Value>autópálya</Value>
+            <Value>autóút</Value>
+            <Value>állat- és növ.kert</Value>
+            <Value>állomás</Value>
+            <Value>árnyék</Value>
+            <Value>árok</Value>
+            <Value>átjáró</Value>
+            <Value>barakképület</Value>
+            <Value>barlang</Value>
+            <Value>bánya</Value>
+            <Value>bányatelep</Value>
+            <Value>bástya</Value>
+            <Value>bástyája</Value>
+            <Value>bejáró</Value>
+            <Value>bekötőút</Value>
+            <Value>csárda</Value>
+            <Value>csónakházak</Value>
+            <Value>domb</Value>
+            <Value>dűlő</Value>
+            <Value>dűlősor</Value>
+            <Value>dűlőterület</Value>
+            <Value>dűlőút</Value>
+            <Value>egyetemváros</Value>
+            <Value>egyéb</Value>
+            <Value>elágazás</Value>
+            <Value>emlékút</Value>
+            <Value>erdészház</Value>
+            <Value>erdészlak</Value>
+            <Value>erdő</Value>
+            <Value>erdősor</Value>
+            <Value>fasor</Value>
+            <Value>fasora</Value>
+            <Value>felső</Value>
+            <Value>forduló</Value>
+            <Value>föld</Value>
+            <Value>főmérnökség</Value>
+            <Value>főtér</Value>
+            <Value>főút</Value>
+            <Value>gát</Value>
+            <Value>gátőrház</Value>
+            <Value>gátsor</Value>
+            <Value>gyár</Value>
+            <Value>gyártelep</Value>
+            <Value>gyárváros</Value>
+            <Value>gyümölcsös</Value>
+            <Value>hajóállomás</Value>
+            <Value>határsor</Value>
+            <Value>határút</Value>
+            <Value>ház</Value>
+            <Value>hegy</Value>
+            <Value>hegyhát</Value>
+            <Value>hegyhátdűlő</Value>
+            <Value>hegyhátköz</Value>
+            <Value>hídfő</Value>
+            <Value>hrsz.</Value>
+            <Value>iskola</Value>
+            <Value>játszótér</Value>
+            <Value>kapu</Value>
+            <Value>kastély</Value>
+            <Value>kert</Value>
+            <Value>kertsor</Value>
+            <Value>kilátó</Value>
+            <Value>kioszk</Value>
+            <Value>kocsiszín</Value>
+            <Value>kolónia</Value>
+            <Value>korzó</Value>
+            <Value>kör</Value>
+            <Value>körönd</Value>
+            <Value>körtér</Value>
+            <Value>körút</Value>
+            <Value>körvasútsor</Value>
+            <Value>körzet</Value>
+            <Value>kultúrpark</Value>
+            <Value>kunyhó</Value>
+            <Value>kút</Value>
+            <Value>kültelek</Value>
+            <Value>lakóház</Value>
+            <Value>lakónegyed</Value>
+            <Value>lakópark</Value>
+            <Value>lakótelep</Value>
+            <Value>lejáró</Value>
+            <Value>lejtő</Value>
+            <Value>lépcső</Value>
+            <Value>liget</Value>
+            <Value>major</Value>
+            <Value>malom</Value>
+            <Value>menedékház</Value>
+            <Value>mélyút</Value>
+            <Value>munkásszálló</Value>
+            <Value>műút</Value>
+            <Value>oldal</Value>
+            <Value>orom</Value>
+            <Value>őrház</Value>
+            <Value>őrházak</Value>
+            <Value>őrházlak</Value>
+            <Value>park</Value>
+            <Value>parkja</Value>
+            <Value>part</Value>
+            <Value>pálya</Value>
+            <Value>pályaudvar</Value>
+            <Value>piac</Value>
+            <Value>pihenő</Value>
+            <Value>pince</Value>
+            <Value>pincesor</Value>
+            <Value>puszta</Value>
+            <Value>rakpart</Value>
+            <Value>repülőtér</Value>
+            <Value>rész</Value>
+            <Value>rét</Value>
+            <Value>sarok</Value>
+            <Value>sánc</Value>
+            <Value>sávház</Value>
+            <Value>sétány</Value>
+            <Value>sor</Value>
+            <Value>sora</Value>
+            <Value>sportpálya</Value>
+            <Value>sporttelep</Value>
+            <Value>stadion</Value>
+            <Value>strandfürdő</Value>
+            <Value>sugárút</Value>
+            <Value>szállás</Value>
+            <Value>szállások</Value>
+            <Value>szer</Value>
+            <Value>szél</Value>
+            <Value>sziget</Value>
+            <Value>szivattyútelep</Value>
+            <Value>szőlő</Value>
+            <Value>szőlőhegy</Value>
+            <Value>szőlők</Value>
+            <Value>tag</Value>
+            <Value>tanya</Value>
+            <Value>tanyák</Value>
+            <Value>telep</Value>
+            <Value>temető</Value>
+            <Value>tere</Value>
+            <Value>tető</Value>
+            <Value>télikikötő</Value>
+            <Value>tömb</Value>
+            <Value>turistaház</Value>
+            <Value>udvar</Value>
+            <Value>utak</Value>
+            <Value>utcája</Value>
+            <Value>útja</Value>
+            <Value>útőrház</Value>
+            <Value>üdülő</Value>
+            <Value>üdülő-part</Value>
+            <Value>üdülő-sor</Value>
+            <Value>üdülő-telep</Value>
+            <Value>vadaskert</Value>
+            <Value>vadászház</Value>
+            <Value>vasútállomás</Value>
+            <Value>vasútimegálló</Value>
+            <Value>vasútiőrház</Value>
+            <Value>vasútsor</Value>
+            <Value>vágóhíd</Value>
+            <Value>vár</Value>
+            <Value>várkerület</Value>
+            <Value>várköz</Value>
+            <Value>város</Value>
+            <Value>vezetőút</Value>
+            <Value>villasor</Value>
+            <Value>vitorláskikötő</Value>
+            <Value>vízmű</Value>
+            <Value>völgy</Value>
+            <Value>zsilip</Value>
+            <Value>zug</Value>
+            <Value>u.</Value>
+            <Value>u</Value>
+        </ValuesList>
+        <ValuesList id="-1220205409" index="2">
+            <List>HU311500=NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU211000=NAV Baranya Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU521000=NAV Békés Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU411000=NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU511000=NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU821000=NAV Fejér Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU611000=NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</List>
+            <List>HU711000=NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU421000=NAV Heves Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU321000=NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU160000=NAV Kelet-budapesti Adó- és Vámigazgatósága</List>
+            <List>HU102000=NAV Kiemelt Adó- és Vámigazgatósága</List>
+            <List>HU621000=NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU831000=NAV Nógrád Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU811000=NAV Pest Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU221000=NAV Somogy Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU721000=NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU231000=NAV Tolna Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU911000=NAV Vas Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU631000=NAV Veszprém Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU921000=NAV Zala Vármegyei Adó- és Vámigazgatósága</List>
+            <Value>HU311500</Value>
+            <Value>HU211000</Value>
+            <Value>HU521000</Value>
+            <Value>HU411000</Value>
+            <Value>HU511000</Value>
+            <Value>HU821000</Value>
+            <Value>HU611000</Value>
+            <Value>HU711000</Value>
+            <Value>HU421000</Value>
+            <Value>HU321000</Value>
+            <Value>HU160000</Value>
+            <Value>HU102000</Value>
+            <Value>HU621000</Value>
+            <Value>HU831000</Value>
+            <Value>HU811000</Value>
+            <Value>HU221000</Value>
+            <Value>HU721000</Value>
+            <Value>HU231000</Value>
+            <Value>HU911000</Value>
+            <Value>HU631000</Value>
+            <Value>HU921000</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
